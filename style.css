@@ -1,0 +1,175 @@
+* { 
+    box-sizing: border-box; 
+    /* Faz width e height incluírem padding e border no cálculo total do 
+tamanho do elemento */ 
+    margin: 0; 
+    /* Remove a margem padrão que o navegador aplica nos elementos */ 
+    padding: 0; 
+    /* Remove o espaçamento interno padrão que o navegador aplica nos elementos 
+*/ 
+} 
+ 
+body { 
+    font-family: Arial, Helvetica, sans-serif; 
+    /* Define a fonte principal do texto da página, com 
+fontes alternativas caso a primeira não exista */ 
+    line-height: 1.6; 
+    /* Aumenta a altura entre as linhas do texto para melhorar a leitura */ 
+    color: #1f2937; 
+    /* Define a cor padrão do texto */ 
+    background: #f9fafb; 
+    /* Define a cor de fundo da página */ 
+} 
+ 
+.container { 
+    width: min(1100px, 90%); 
+    /* Define a largura como no máximo 1100px ou 90% da tela, 
+escolhendo o menor valor */ 
+    margin: 0 auto; 
+    /* Remove margem em cima/baixo e centraliza horizontalmente o bloco */ 
+} 
+ 
+header { 
+    background: #111827; 
+    /* Define a cor de fundo do cabeçalho */ 
+    color: white; 
+    /* Define a cor do texto dentro do cabeçalho */ 
+    padding: 20px 0; 
+    /* Adiciona espaço interno em cima e embaixo, sem espaço nas laterais */ 
+} 
+ 
+nav { 
+    display: flex; 
+    /* Coloca os elementos do menu em layout flexível */ 
+    justify-content: space-between; 
+    /* Distribui os itens com espaço entre eles */ 
+    align-items: center; 
+    /* Alinha os itens verticalmente ao centro */ 
+ 
+    gap: 16px; 
+    /* Cria um espaçamento entre os itens filhos */ 
+    flex-wrap: wrap; 
+    /* Permite que os itens quebrem para a linha de baixo em telas menores */ 
+} 
+ 
+nav ul { 
+    list-style: none; 
+    /* Remove as bolinhas padrão da lista */ 
+    display: flex; 
+    /* Coloca os itens da lista lado a lado */ 
+    gap: 16px; 
+    /* Adiciona espaçamento entre os itens da lista */ 
+} 
+ 
+nav a { 
+    color: white; 
+    /* Define a cor dos links do menu */ 
+    text-decoration: none; 
+    /* Remove o sublinhado padrão dos links */ 
+    font-weight: bold; 
+    /* Deixa o texto do link em negrito */ 
+} 
+ 
+.hero { 
+    padding: 60px 0; 
+    /* Adiciona espaço interno em cima e embaixo da seção principal */ 
+    text-align: center; 
+    /* Centraliza o texto horizontalmente */ 
+} 
+ 
+.hero h1 { 
+    font-size: 2.5rem; 
+    /* Define um tamanho grande para o título principal */ 
+    margin-bottom: 16px; 
+    /* Adiciona espaço abaixo do título */ 
+} 
+ 
+.hero p { 
+    max-width: 700px; 
+    /* Limita a largura máxima do parágrafo para facilitar a leitura */ 
+    margin: 0 auto 24px; 
+    /* Remove margem em cima, centraliza horizontalmente e adiciona 
+margem embaixo */ 
+} 
+ 
+.btn { 
+    display: inline-block; 
+    /* Faz o link se comportar como bloco em linha, permitindo padding e 
+tamanho melhor controlados */ 
+    background: #2563eb; 
+    /* Define a cor de fundo do botão */ 
+    color: white; 
+    /* Define a cor do texto do botão */ 
+    text-decoration: none; 
+    /* Remove o sublinhado do link */ 
+    padding: 12px 24px; 
+    /* Adiciona espaço interno vertical e horizontal */ 
+    border-radius: 8px; 
+    /* Arredonda os cantos do botão */ 
+    font-weight: bold; 
+    /* Deixa o texto do botão em negrito */ 
+} 
+ 
+.features { 
+    padding: 40px 0; 
+    /* Adiciona espaço interno em cima e embaixo da seção */ 
+    background: white; 
+    /* Define fundo branco para destacar a seção */ 
+} 
+ 
+.grid { 
+    display: grid; 
+    /* Ativa layout em grade para os elementos filhos */ 
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); 
+    /* Cria colunas responsivas que 
+se ajustam automaticamente com mínimo de 220px */ 
+    gap: 20px; 
+    /* Define o espaço entre os itens da grade */ 
+} 
+ 
+article { 
+    background: #f3f4f6; 
+    /* Define uma cor de fundo clara para os cards */ 
+    padding: 20px; 
+    /* Adiciona espaço interno dentro do card */ 
+    border-radius: 10px; 
+    /* Arredonda os cantos do card */ 
+} 
+ 
+.google-link { 
+    padding: 50px 0; 
+    /* Adiciona espaço interno em cima e embaixo da seção */ 
+ 
+    text-align: center; 
+    /* Centraliza o conteúdo da seção */ 
+} 
+ 
+.google-link img { 
+    max-width: 220px; 
+    /* Limita a largura máxima da imagem */ 
+    width: 100%; 
+    /* Faz a imagem ocupar 100% do espaço disponível do elemento pai */ 
+    height: auto; 
+    /* Mantém a proporção original da imagem ao redimensionar */ 
+    transition: transform 0.3s ease; 
+    /* Cria uma animação suave para mudanças na propriedade 
+transform */ 
+} 
+ 
+.google-link img:hover { 
+    transform: scale(1.05); 
+    /* Aumenta levemente a imagem quando o mouse passa sobre ela */ 
+} 
+ 
+footer { 
+    background: #111827; 
+    /* Define a cor de fundo do rodapé */ 
+    color: white; 
+    /* Define a cor do texto do rodapé */ 
+    text-align: center; 
+    /* Centraliza o texto */ 
+    padding: 20px 0; 
+    /* Adiciona espaço interno em cima e embaixo */ 
+    margin-top: 40px; 
+    /* Cria um espaço acima do rodapé */ 
+} 

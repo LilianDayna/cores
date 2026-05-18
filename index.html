@@ -1,0 +1,130 @@
+<!DOCTYPE html> 
+<!-- Informa ao navegador que este documento usa HTML5 --> 
+<html lang="pt-BR"> 
+<!-- Elemento raiz da página; envolve todo o conteúdo HTML --> 
+ 
+<head> 
+    <!-- Contém metadados, título da página e configurações que não aparecem diretamente no 
+conteúdo --> 
+ 
+    <meta charset="UTF-8" /> 
+    <!-- Define a codificação de caracteres como UTF-8 para suportar acentos e caracteres 
+especiais --> 
+ 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /> 
+    <!-- Faz a página se adaptar corretamente a telas menores, como celulares --> 
+ 
+    <meta name="description" content="Landing page simples em HTML com tags semânticas 
+modernas." /> 
+    <!-- Fornece uma descrição da página para mecanismos de busca e compartilhamentos --> 
+ 
+    <title>Landing Page Simples</title> 
+    <!-- Define o título que aparece na aba do navegador --> 
+ 
+    <link rel="stylesheet" href="style.css"> 
+ 
+</head> 
+ 
+<body> 
+    <!-- Tag <body>: contém todo o conteúdo visível da página --> 
+ 
+    <header> 
+        <!-- Tag <header>: representa o cabeçalho da página ou de uma seção --> 
+ 
+        <div class="container"> 
+            <!-- Tag <div>: usada para agrupar elementos e facilitar organização/estilização --> 
+ 
+            <nav> 
+                <!-- Tag <nav>: usada para agrupar links de navegação principais --> 
+ 
+                <h2>Minha Landing Page</h2> 
+                <!-- Tag <h2>: título de nível 2, usado para subtítulos ou títulos secundários --> 
+ 
+                <ul> 
+                    <!-- Tag <ul>: cria uma lista não ordenada --> 
+ 
+                    <li><a href="#inicio">Início</a></li> 
+                    <!-- Tag <li>: item de uma lista --> 
+                    <!-- Tag <a>: cria um link clicável --> 
+ 
+                    <li><a href="#beneficios">Benefícios</a></li> 
+                    <li><a href="#google">Google</a></li> 
+                </ul> 
+            </nav> 
+        </div> 
+    </header> 
+ 
+    <main> 
+        <!-- Tag <main>: representa o conteúdo principal da página --> 
+ 
+        <section class="hero" id="inicio"> 
+            <!-- Tag <section>: agrupa um bloco temático de conteúdo --> 
+ 
+            <div class="container"> 
+                <h1>Crie páginas modernas usando HTML semântico</h1> 
+                <!-- Tag <h1>: título principal da página, importante para estrutura e SEO --> 
+ 
+                <p> 
+                    Esta é uma landing page simples feita somente com HTML e CSS interno, 
+                    usando tags semânticas muito comuns no mercado de frontend atual. 
+                </p> 
+                <!-- Tag <p>: representa um parágrafo de texto --> 
+ 
+                <a href="#beneficios" class="btn">Ver benefícios</a> 
+            </div> 
+        </section> 
+ 
+        <section class="features" id="beneficios"> 
+            <div class="container"> 
+                <h2 style="text-align: center; margin-bottom: 24px;">Principais vantagens</h2> 
+ 
+                <div class="grid"> 
+                    <article> 
+                        <!-- Tag <article>: representa um bloco de conteúdo independente --> 
+ 
+                        <h3>HTML Semântico</h3> 
+                        <!-- Tag <h3>: título de nível 3, usado para subtítulos menores --> 
+ 
+                        <p>Melhora a organização do código e ajuda na acessibilidade.</p> 
+                    </article> 
+ 
+                    <article> 
+                        <h3>Estrutura Profissional</h3> 
+                        <p>Usa tags modernas como header, nav, main, section, article e footer.</p> 
+                    </article> 
+ 
+                    <article> 
+                        <h3>Fácil Manutenção</h3> 
+                        <p>O código fica mais legível para qualquer dev frontend do time.</p> 
+                    </article> 
+                </div> 
+            </div> 
+        </section> 
+ 
+        <section class="google-link" id="google"> 
+            <div class="container"> 
+                <h2>Clique na imagem para entrar no Google</h2> 
+ 
+                <a href="https://www.google.com" target="_blank" rel="noopener noreferrer"> 
+                    <!-- target="_blank": abre o link em nova aba --> 
+                    <!-- rel="noopener noreferrer": melhora segurança ao abrir nova aba --> 
+ 
+                    <img 
+src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg" 
+                        alt="Logo do Google" /> 
+                    <!-- Tag <img>: exibe uma imagem --> 
+                    <!-- alt: texto alternativo para acessibilidade e caso a imagem não carregue --> 
+                </a> 
+            </div> 
+        </section> 
+    </main> 
+ 
+    <footer> 
+        <!-- Tag <footer>: representa o rodapé da página --> 
+ 
+<div class="container"> 
+<p>&copy; 2026 - Exemplo de Landing Page em HTML</p> 
+</div> 
+</footer> 
+</body> 
+</html>
